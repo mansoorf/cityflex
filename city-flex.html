@@ -1,0 +1,184 @@
+<html>
+    <head>
+        <title> City Flex - Mansoor</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            *{
+                box-sizing: border-box;
+            }
+            body{
+                margin: 0;
+            }
+            a{
+                text-decoration: none;
+            }
+            ul{
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+            .container {
+                width: 75%;
+                margin: 0 auto;
+            }
+            .header a{
+                color:#093a58;
+                font-size: 18px;
+            }
+            .header .header-flex{
+                padding: 10px 10px;
+                display: flex;
+                justify-content: space-between;     
+                align-items: center;           
+            }
+            .menu ul {
+                display: flex;
+                gap: 10px;
+            }
+             .menu ul li a{
+                font-size: 16px;
+                text-transform:uppercase;
+                display: block;
+                padding: 0 15px;
+                color:#3acec2;
+             }
+             .menu ul li a:hover{
+                color:#093a58;
+             }
+             .hero-box{
+                padding: 15px 0;
+                background-color:#3acec2 ;
+             }
+             .hero-box img{
+                width: 190px;
+                height: auto;
+             }
+             .hero-box p{
+                margin: 0;
+             }
+             .hero-flex{
+                padding: 15px 0;
+                color:white;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+             }
+             .article {
+                margin: 50px 0;
+             }
+             .article .article-flex {
+                display: flex;
+                gap: 15px;
+             }
+             .article .article-title{
+                color:#093a58;
+             }
+             .article .col-1 ,.article .col-3{
+                width: 30%;
+             }
+             .article .col-2{
+                width: 40%;
+             }
+             .footer{
+                padding: 10px 0;
+                background-color:#d9e4ea;
+                text-align: center;
+             }
+
+             @media(max-width:1000px) {
+              
+                .container{
+                    width: 100%;
+                } 
+                .article .article-flex {
+                    flex-wrap: wrap;
+                    gap: 0;
+                }
+                .article .col{
+                    padding: 0 10px;
+                }
+                 .article .col-1 ,.article .col-3{
+                    width: 50%;
+                 }
+                 .article .col-2{
+                    order: 3;
+                 }
+                 .article .col-2{
+                    width: 100%;
+                 }       
+             }
+
+             @media (max-width: 850px){
+                 .header .header-flex {
+                    flex-wrap: wrap;
+                    width:100%;
+                    justify-content: center;
+                }
+                .article .col-1 ,.article .col-2, .article .col-3{
+                    width: 100%;
+             }
+                 .article .col-3 {
+                    order: 3;
+             }
+            }
+
+        </style>
+    </head>
+    <body>
+    <div class="header">
+        <div class="container">
+            <div class="header-flex">
+            <div class="logo">
+                <h1><a href="#">Best City Guide</a></h1>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Ice Cream</a></li>
+                    <li><a href="#">Donuts</a></li>
+                    <li><a href="#">TEA</a></li>
+                    <li><a href="#">Coffee</a></li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="hero-box">
+        <div class="container">
+            <div class="hero-flex">
+                <img src="images/city.svg" />
+                <h2>The Best City</h2>
+                <p>The best drinks and eats in the best city ever.</p>
+            </div>
+        </div>
+    </div>
+    <div class="article">
+        <div class="container">
+           <div class="article-flex">
+                <div class="col col-1">
+                    <div class="article-title"><h3>Welcome!</h3></div>
+                    <p>Everything in this city is worth waiting in line for.</p>
+                    <p>Cupcake ipsum dolor sit. Amet chocolate cake gummies jelly beans candy bonbon brownie candy. Gingerbread powder muffin. Icing cotton candy. Croissant icing pie ice cream brownie I love cheesecake cookie. Pastry chocolate pastry jelly croissant.</p>
+                    <p>Cake sesame snaps sweet tart candy canes tiramisu I love oat cake chocolate bar. Jelly beans pastry brownie sugar plum pastry bear claw tiramisu tootsie roll. Tootsie roll wafer I love chocolate donuts.</p>
+                </div>
+                <div class="col col-2">
+                    <div class="article-title"><h3>Welcome!</h3></div>
+                    <div class="photo">
+                        <img src="images/food.svg" />
+                    </div>         
+                    <p>macaroon pie brownie. Cookie marshmallow liquorice gingerbread caramels toffee I love chocolate. Wafer lollipop dessert. Bonbon jelly beans pudding dessert sugar plum. Marzipan toffee dragée chocolate bar candy toffee pudding I love. Gummi bears pie gingerbread lollipop.</p>
+                </div>
+                <div class="col col-3">
+                    <div class="article-title"><h3>How to get here</h3></div>
+                    <p><b>Plane:</b> Tiramisu caramels gummies chupa chups lollipop muffin. Jujubes chocolate caramels cheesecake brownie lollipop dragée cheesecake.</p>
+                    <p><b>Train:</b> Pie apple pie pudding I love wafer toffee liquorice sesame snaps <a href="#">lemon</a> drops. Lollipop gummi bears dessert muffin I love fruitcake toffee pie.</p>
+                    <p><b>Car:</b> Jelly cotton candy bonbon jelly-o jelly-o I love. I love sugar plum chocolate cake pie I love pastry liquorice.</p>
+                </div>
+                </div>
+           </div> 
+        </div>
+        <div class="footer">
+            <p>©2017 Residents of The Best City Ever.</p>
+        </div>
+    </div>
+    </body>
+</html>
